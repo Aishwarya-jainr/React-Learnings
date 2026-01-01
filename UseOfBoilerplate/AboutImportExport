@@ -1,0 +1,12 @@
+// export default - can be only one in the file 
+// import abc from "./App.jsx"  --> Name changed here 
+// - we can change files name as it is only one in the file 
+
+// export const a = 12 - can be more than one 
+// import {a} frrom "./App.jsx" --> Name is not changed here 
+// - can be called with curly braces 
+// - name should be same as more exports can be there
+
+// return can be only one 
+// anything after return can't be executed 
+// only html can be returned - multiple in one wrapper (enclosing in a div)

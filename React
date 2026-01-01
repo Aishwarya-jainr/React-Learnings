@@ -1,0 +1,16 @@
+react ?
+spa and mpa 
+role of virtual dom - fast , uses reconsellation in react
+CRA and Vite - cra not up to date
+folder structure 
+prop
+usestates - react form hook to update value
+
+React-form-hook
+
+ContextApi --> 
+CreateContext - stores value 
+Provider - have values we want globally 
+ -- we have to wrap app in main with adding children para in contextprovider 
+useContext - allotes to whome we have to provide the stored value  
+ 

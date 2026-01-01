@@ -1,0 +1,12 @@
+ACTION - used to manipulate data in store 
+
+When we need to perform any action following procedure performs :- 
+data fetched from backend 
+async action(api) : done by react components -> Sync action -> data(store)
+
+When uses static data :- 
+Sync action -> Store 
+
+To send data in stoe ->
+- a normal function is called 
+- nbut an action(function) is dispatched
